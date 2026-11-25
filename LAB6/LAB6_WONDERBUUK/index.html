@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Web Development Quiz</h1>
+        <p>Test your knowledge of HTML, CSS and JavaScript!</p>
+    </header>
+
+    <main>
+        <!-- Start screen -->
+        <section id="start-section">
+            <p>There are 5 questions. You have 15 seconds for each question.</p>
+            <button id="start-btn" onclick="startQuiz()">Start Quiz</button>
+        </section>
+
+        <!-- Question section -->
+        <section id="quiz-section" class="hidden">
+            <div class="quiz-info">
+                <span id="question-number">Question 1</span>
+                <span id="timer">Time: 15s</span>
+            </div>
+            <h2 id="question">Question text</h2>
+            <div id="options"></div>
+
+            <!-- Feedback section -->
+            <div id="feedback"></div>
+
+            <button id="submit-btn" onclick="checkAnswer()">Submit</button>
+            <button id="next-btn" class="hidden" onclick="nextQuestion()">Next</button>
+        </section>
+    </main>
+
+    <!-- Footer to show score -->
+    <footer id="score-footer">
+        <p id="score">Score: 0</p>
+        <button id="restart-btn" class="hidden" onclick="startQuiz()">Try Again</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

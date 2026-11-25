@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f0fe;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #3f51b5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#start-section {
+    text-align: center;
+}
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#timer {
+    color: #e53935;
+}
+
+#question {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Answer options */
+.option {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.option:hover {
+    background-color: #e3e7fd;
+}
+
+.option.selected {
+    border-color: #3f51b5;
+    background-color: #c5cae9;
+}
+
+.option.correct {
+    background-color: #c8e6c9;
+    border-color: #4caf50;
+}
+
+.option.wrong {
+    background-color: #ffcdd2;
+    border-color: #e53935;
+}
+
+/* Feedback */
+#feedback {
+    margin: 15px 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.correct-text {
+    color: #2e7d32;
+}
+
+.wrong-text {
+    color: #c62828;
+}
+
+/* Buttons */
+button {
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #303f9f;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #3f51b5;
+    color: white;
+    font-size: 18px;
+}
+
+footer button {
+    background-color: white;
+    color: #3f51b5;
+    margin-top: 5px;
+}
+
+/* Responsive for small screens */
+@media (max-width: 650px) {
+    main {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    #question {
+        font-size: 18px;
+    }
+}
