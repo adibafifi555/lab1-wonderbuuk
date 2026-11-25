@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+
+    <!-- Link external CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Link external JavaScript -->
+    <script src="grade.js" defer></script>
+</head>
+<body>
+
+    <!-- Page heading -->
+    <h1>Student Grade Calculator</h1>
+
+    <!-- Student grade form -->
+    <form name="gradeForm">
+
+        <!-- Student name input -->
+        <label>Name:</label>
+        <input type="text" name="name" id="name">
+        <br><br>
+
+        <!-- Student mark input -->
+        <label>Mark (0-100):</label>
+        <input type="text" name="mark" id="mark">
+        <br><br>
+
+        <!-- Random mark button -->
+        <button type="button" onclick="randomMark()">
+            Random Mark
+        </button>
+
+        <!-- Check grade button -->
+        <button type="button" onclick="checkMark()">
+            Check Grade
+        </button>
+
+    </form>
+
+    <!-- Display result -->
+    <p id="result"></p>
+
+    <!-- Display checking date and time -->
+    <p id="checkTime"></p>
+
+    <!-- Show grade table button -->
+    <button type="button" onclick="showTable()">
+        Show Grade Table
+    </button>
+
+    <!-- Grade table container -->
+    <div id="tableContainer"></div>
+
+</body>
+</html>

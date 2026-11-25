@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game</title>
+
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header section -->
+    <header>
+        <h1>Rock, Paper, Scissors Game</h1>
+        <p>Play against the computer and try to win!</p>
+    </header>
+
+    <!-- Player name section -->
+    <section>
+        <h2>Player Information</h2>
+
+        <label for="playerName">Enter Your Name:</label>
+        <input type="text" id="playerName" placeholder="Your name">
+
+        <button onclick="startGame()">Start Game</button>
+
+        <p id="welcome"></p>
+    </section>
+
+    <!-- Game section -->
+    <section>
+        <h2>Choose Your Move</h2>
+
+        <button onclick="playRound('rock')">Rock</button>
+        <button onclick="playRound('paper')">Paper</button>
+        <button onclick="playRound('scissors')">Scissors</button>
+
+        <div class="choices">
+            <div>
+                <h3>You</h3>
+                <img id="playerImg" src="rock.png" alt="Player choice">
+            </div>
+
+            <div>
+                <h3>Computer</h3>
+                <img id="computerImg" src="rock.png" alt="Computer choice">
+            </div>
+        </div>
+    </section>
+
+    <!-- Result section -->
+    <section>
+        <h2>Game Result</h2>
+        <p id="result">Waiting for your choice...</p>
+
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+            <p>Wins: <span id="wins">0</span></p>
+            <p>Losses: <span id="losses">0</span></p>
+            <p>Draws: <span id="draws">0</span></p>
+        </div>
+    </section>
+
+    <!-- Game history section -->
+    <section>
+        <h2>Game History</h2>
+
+        <table id="history">
+            <tr>
+                <th>Round</th>
+                <th>You</th>
+                <th>Computer</th>
+                <th>Result</th>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Summary and reset buttons -->
+    <section>
+        <button onclick="showSummary()">Show Summary</button>
+        <button onclick="resetGame()">Reset</button>
+
+        <p id="summary"></p>
+    </section>
+
+    <!-- Footer section -->
+    <footer>
+        <p id="startTime"></p>
+        <p>&copy; 2026 Rock Paper Scissors Game</p>
+    </footer>
+
+    <!-- Link external JavaScript file -->
+    <script src="game.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+
+    <!-- Link JavaScript file -->
+    <script src="grade.js"></script>
+</head>
+<body>
+
+    <!-- Page heading -->
+    <h1>Student Grade Calculator</h1>
+
+    <!-- Student grade form -->
+    <form name="gradeForm">
+
+        <!-- Student name -->
+        <label>Name:</label>
+        <input type="text" name="name" id="name">
+        <br><br>
+
+        <!-- Student mark -->
+        <label>Mark (0-100):</label>
+        <input type="text" name="mark" id="mark">
+        <br><br>
+
+        <!-- Check grade button -->
+        <button type="button" onclick="checkMark()">
+            Check Grade
+        </button>
+
+    </form>
+
+    <!-- Display result -->
+    <p id="result"></p>
+
+    <!-- Show grade table button -->
+    <button type="button" onclick="showTable()">
+        Show Grade Table
+    </button>
+
+    <!-- Grade table container -->
+    <div id="tableContainer"></div>
+
+</body>
+</html>
