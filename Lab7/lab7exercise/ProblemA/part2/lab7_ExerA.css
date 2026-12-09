@@ -1,0 +1,180 @@
+/* NEW: Smooth scrolling for navigation links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f8f0;
+}
+
+/* NEW: Fixed vertical side navigation */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 180px;
+    height: 100%;
+    background-color: darkgreen;
+    padding-top: 20px;
+}
+
+/* Side navigation heading */
+.sidebar h3 {
+    color: white;
+    text-align: center;
+}
+
+/* Side navigation links */
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+/* NEW: Hover effect for navigation links */
+.sidebar a:hover {
+    background-color: lightgreen;
+    color: black;
+}
+
+/* NEW: Keep main content clear of the fixed sidebar */
+.main-content {
+    margin-left: 200px;
+    padding: 20px;
+}
+
+/* Heading styling */
+h1, h2 {
+    text-align: center;
+}
+
+/* Banner styling */
+.banner {
+    position: relative;
+    text-align: center;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Place the banner title over the image with a transparent background */
+.banner h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 15px;
+    width: 80%;
+}
+
+/* Slideshow styling */
+.slideshow img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: none;
+}
+
+/* NEW: Registration progress container */
+.progress-container {
+    width: 100%;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* NEW: Registration progress bar */
+.progress-bar {
+    width: 60%;
+    height: 30px;
+    background-color: green;
+    border-radius: 10px;
+    transition: width 0.5s;
+}
+
+/* NEW: Percentage text styling */
+#progressText {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Button styling */
+button {
+    background-color: green;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: darkgreen;
+}
+
+/* NEW: Style disabled buttons */
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+/* NEW: Registration full message */
+#fullMessage {
+    color: red;
+    font-weight: bold;
+}
+
+/* NEW: FAQ question styling */
+.question {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background-color: #c8e6c9;
+    color: black;
+    padding: 15px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* FAQ question hover effect */
+.question:hover {
+    background-color: #a5d6a7;
+}
+
+/* NEW: Hide FAQ answers by default */
+.answer {
+    display: none;
+    background-color: white;
+    padding: 15px;
+}
+
+/* NEW: Show an FAQ answer when its question is clicked */
+.answer.open {
+    display: block;
+}
+
+/* NEW: Responsive layout for smaller screens */
+@media screen and (max-width: 600px) {
+    .sidebar {
+        width: 120px;
+    }
+
+    .main-content {
+        margin-left: 130px;
+        padding: 10px;
+    }
+
+    .sidebar a {
+        padding: 10px;
+    }
+}

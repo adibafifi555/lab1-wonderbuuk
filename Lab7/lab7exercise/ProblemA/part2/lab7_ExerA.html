@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- Link the external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+
+    <!-- Link the external JavaScript file -->
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+<body>
+
+    <!-- Vertical side navigation -->
+    <nav class="sidebar">
+        <h3>EcoKampus</h3>
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#progress">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="main-content">
+
+        <!-- Home and banner section -->
+        <section id="home" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1>EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Automatic slideshow section -->
+        <section id="activities">
+            <h2>Volunteer Activities</h2>
+            <div class="slideshow">
+                <img class="slides" src="photo1.jpg" alt="Beach clean-up">
+                <img class="slides" src="photo2.jpg" alt="Tree planting">
+                <img class="slides" src="photo3.jpg" alt="Recycling booth">
+            </div>
+        </section>
+
+        <!-- Volunteer registration progress section -->
+        <section id="progress">
+            <h2>Volunteer Registration Progress</h2>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <!-- Show the progress percentage as text -->
+            <p id="progressText">60%</p>
+
+            <!-- Join and Reset buttons -->
+            <button id="joinBtn">Join as Volunteer</button>
+            <button id="resetBtn">Reset</button>
+
+            <!-- Show a message when registration is full -->
+            <p id="fullMessage" role="status"></p>
+        </section>
+
+        <!-- FAQ section: each answer opens and closes independently -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <button class="question" type="button">Who can join?</button>
+                <div class="answer">All UMT students are welcome.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="question" type="button">How do I register?</button>
+                <div class="answer">Click the Join as Volunteer button to register.</div>
+            </div>
+
+            <!-- Third FAQ question -->
+            <div class="faq-item">
+                <button class="question" type="button">Where will the event take place?</button>
+                <div class="answer">The event will take place at the beach near UMT.</div>
+            </div>
+
+            <!-- Fourth FAQ question -->
+            <div class="faq-item">
+                <button class="question" type="button">What should I bring?</button>
+                <div class="answer">Please bring water, a hat and suitable clothing.</div>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>

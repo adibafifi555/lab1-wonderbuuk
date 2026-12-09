@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f8f0;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        /* FIX 1: Add position relative to make the title position inside the banner */
+        .banner {
+            position: relative; /* CORRECTED */
+            text-align: center;
+        }
+
+        .banner img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        /* FIX 2: Use absolute positioning to place the title on the image */
+        .banner h1 {
+            position: absolute; /* CORRECTED */
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: rgba(0, 0, 0, 0.5); /* CORRECTED: Transparent background */
+            color: white;
+            padding: 15px;
+            width: 80%;
+        }
+
+        /* FIX 3: Hide slideshow images before displaying them */
+        .slideshow img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: none; /* ADDED */
+        }
+
+        /* Volunteer Progress Bar */
+        .progress-container {
+            width: 100%;
+            background-color: #ddd;
+            border-radius: 10px;
+        }
+
+        .progress-bar {
+            width: 60%;
+            height: 30px;
+            background-color: green;
+            text-align: center;
+            color: white;
+            line-height: 30px;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        /* FIX 4: Hide FAQ answers until the question is clicked */
+        .answer {
+            display: none; /* CORRECTED */
+            background-color: white;
+            padding: 10px;
+        }
+
+        .question {
+            background-color: #c8e6c9;
+            padding: 12px;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Banner Section -->
+    <div class="banner">
+        <img src="banner.jpg" alt="Students cleaning the beach">
+        <h1>EcoKampus Volunteer Day</h1>
+    </div>
+
+    <!-- Slideshow Section -->
+    <h2>Volunteer Activities</h2>
+
+    <div class="slideshow">
+        <img class="slides" src="photo1.jpg" alt="Beach clean-up">
+        <img class="slides" src="photo2.jpg" alt="Tree planting">
+        <img class="slides" src="photo3.jpg" alt="Recycling booth">
+    </div>
+
+    <!-- Volunteer Progress Section -->
+    <h2>Volunteer Registration Progress</h2>
+
+    <div class="progress-container">
+        <div class="progress-bar">60%</div>
+    </div>
+
+    <!-- FIX 5: Add onclick to make the button work -->
+    <button onclick="joinVolunteer()">Join as Volunteer</button> <!-- ADDED -->
+
+    <!-- FAQ Section -->
+    <h2>Frequently Asked Questions</h2>
+
+    <!-- FIX 6: Add onclick to open and close FAQ -->
+    <div class="question" onclick="toggleFAQ('faq1')"> <!-- ADDED -->
+        Who can join?
+    </div>
+
+    <div class="answer" id="faq1">
+        All UMT students are welcome.
+    </div>
+
+    <!-- Additional FAQ -->
+    <div class="question" onclick="toggleFAQ('faq2')">
+        How do I register?
+    </div>
+
+    <div class="answer" id="faq2">
+        Click the Join as Volunteer button to register.
+    </div>
+
+    <script>
+
+        // FIX 7: Add slideIndex to control the current slideshow image
+        let slideIndex = 0; // ADDED
+
+        // FIX 8: Create function to run the automatic slideshow
+        function showSlides() { // ADDED
+
+            let slides = document.getElementsByClassName("slides");
+
+            // Hide all slideshow images
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+
+            // Move to the next image
+            slideIndex++;
+
+            // Return to the first image after the last image
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+
+            // Display the current image
+            slides[slideIndex - 1].style.display = "block";
+
+            // Change image every 3 seconds
+            setTimeout(showSlides, 3000); // CORRECTED / ADDED
+        }
+
+        // Start the slideshow
+        showSlides(); // ADDED
+
+        // FIX 9: Create function for volunteer button
+        function joinVolunteer() { // ADDED
+            alert("Thank you for joining EcoKampus Volunteer Day!");
+        }
+
+        // FIX 10: Create function to open and close FAQ
+        function toggleFAQ(id) { // ADDED
+
+            let panel = document.getElementById(id);
+
+            // Check whether FAQ is currently open
+            if (panel.style.display === "block") {
+                panel.style.display = "none"; // Close FAQ
+            } else {
+                panel.style.display = "block"; // Open FAQ
+            }
+        }
+
+    </script>
+
+</body>
+</html>
