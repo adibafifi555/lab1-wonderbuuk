@@ -1,0 +1,301 @@
+/* Basic CSS for Hanisah Event Space */
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f2eb;
+    color: #302923;
+}
+
+/* Progress bar */
+#progressBar {
+    height: 5px;
+    width: 0%;
+    background-color: #b58b60;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+/* Side navigation */
+.sidebar {
+    width: 160px;
+    height: 100%;
+    position: fixed;
+    background-color: #302923;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 8px;
+    margin-bottom: 8px;
+}
+
+.sidebar a:hover {
+    background-color: #8b6952;
+}
+
+.main {
+    margin-left: 160px;
+}
+
+/* 1. Background image with text */
+.hero {
+    height: 600px;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    color: white;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    background-color: #b58b60;
+    color: white;
+    padding: 13px 20px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+/* General sections */
+.section {
+    padding: 60px 7%;
+}
+
+.section h2 {
+    color: #76533f;
+    font-size: 30px;
+}
+
+.section > p {
+    line-height: 1.8;
+}
+
+.services {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.services div {
+    background-color: white;
+    padding: 20px;
+    flex: 1;
+    border-bottom: 4px solid #b58b60;
+}
+
+.services p {
+    line-height: 1.6;
+}
+
+/* 4. Slideshow */
+.slideshow {
+    max-width: 800px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.slideshow img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.slide-buttons button {
+    background-color: #76533f;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* 2. Form on image */
+.booking-section {
+    padding: 60px 7%;
+    background-image: linear-gradient(rgba(35,25,20,0.65), rgba(35,25,20,0.65)),
+    url("https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.booking-title {
+    color: white;
+    text-align: center;
+}
+
+.booking-form {
+    background-color: rgba(255,255,255,0.95);
+}
+
+#bookingForm {
+    max-width: 500px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background-color: white;
+}
+
+#bookingForm h3 {
+    color: #76533f;
+}
+
+#bookingForm label {
+    display: block;
+    margin-top: 15px;
+}
+
+#bookingForm input,
+#bookingForm select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+}
+
+#bookingForm button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background-color: #76533f;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* 5. Profile card */
+.profile-card {
+    display: flex;
+    max-width: 750px;
+    margin: 25px auto;
+    background-color: white;
+    box-shadow: 0 3px 10px #d8cfc4;
+}
+
+.profile-card img {
+    width: 40%;
+    object-fit: cover;
+}
+
+.profile-card div {
+    padding: 25px;
+    line-height: 1.7;
+}
+
+.profile-card h3 {
+    color: #76533f;
+}
+
+/* 7. FAQ collapsible section */
+.faq {
+    max-width: 800px;
+}
+
+.question {
+    width: 100%;
+    text-align: left;
+    padding: 16px;
+    margin-top: 10px;
+    border: none;
+    background-color: #76533f;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.answer {
+    display: none;
+    background-color: white;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #302923;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+/* Responsive design for mobile phone */
+@media screen and (max-width: 700px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 8px;
+    }
+
+    .sidebar h2 {
+        display: none;
+    }
+
+    .sidebar a {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .main {
+        margin-left: 0;
+    }
+
+    .hero {
+        height: 500px;
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .services {
+        flex-direction: column;
+    }
+
+    .profile-card {
+        flex-direction: column;
+    }
+
+    .profile-card img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .slideshow img {
+        height: 250px;
+    }
+}

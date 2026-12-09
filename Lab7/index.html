@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hanisah Event Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Progress bar -->
+    <div id="progressBar"></div>
+
+    <!-- Side navigation -->
+    <nav class="sidebar">
+        <h2>H.</h2>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Booking</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="main">
+
+        <!-- 1. Transparent Image Text -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p>HANISAH EVENT SPACE</p>
+                <h1>Make Your Moments Memorable</h1>
+                <p>A beautiful place for weddings, celebrations and special events.</p>
+                <a href="#booking" class="button">Book Your Event</a>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section id="about" class="section">
+            <h2>About Hanisah Event Space</h2>
+            <p>
+                Hanisah Event Space is a venue for people who want to celebrate
+                special moments with family and friends. Our venue is suitable
+                for wedding receptions, engagement ceremonies, birthdays and
+                other events.
+            </p>
+
+            <div class="services">
+                <div>
+                    <h3>Wedding</h3>
+                    <p>A place to celebrate your special day.</p>
+                </div>
+                <div>
+                    <h3>Private Event</h3>
+                    <p>Suitable for family and personal celebrations.</p>
+                </div>
+                <div>
+                    <h3>Corporate Event</h3>
+                    <p>A space for meetings and company events.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="section">
+            <h2>Our Gallery</h2>
+            <p>Some pictures for your event inspiration.</p>
+
+            <div class="slideshow">
+                <img id="slideImage"
+                     src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80"
+                     alt="Wedding event decoration">
+                <div class="slide-buttons">
+                    <button onclick="previousSlide()">Previous</button>
+                    <button onclick="nextSlide()">Next</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="booking" class="booking-section">
+            <div class="booking-title">
+                <h2>Plan Your Event With Us</h2>
+                <p>Fill in the form and tell us about your event.</p>
+            </div>
+
+            <form id="bookingForm">
+                <h3>Event Enquiry Form</h3>
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" placeholder="Enter phone number" required>
+
+                <label for="event">Type of Event</label>
+                <select id="event" required>
+                    <option value="">Choose event</option>
+                    <option>Wedding Reception</option>
+                    <option>Engagement</option>
+                    <option>Birthday</option>
+                    <option>Corporate Event</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="date">Event Date</label>
+                <input type="date" id="date">
+
+                <button type="submit">Submit</button>
+                <p id="formMessage"></p>
+            </form>
+        </section>
+
+        <!-- 5. Profile Card -->
+        <section class="section">
+            <h2>Our Company</h2>
+            <div class="profile-card">
+                <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80"
+                     alt="Event table decoration">
+                <div>
+                    <h3>Hanisah Event Space</h3>
+                    <p>Event Venue</p>
+                    <p>
+                        We provide a comfortable space for weddings and other
+                        special occasions in Kuala Terengganu.
+                    </p>
+                    <a href="https://www.instagram.com/">Instagram</a> |
+                    <a href="https://www.facebook.com/">Facebook</a> |
+                    <a href="https://www.tiktok.com/">TikTok</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section -->
+        <section id="faq" class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <button class="question">What events can be held here?</button>
+                <div class="answer">
+                    <p>We welcome weddings, engagements, birthdays and other events.</p>
+                </div>
+
+                <button class="question">How can I book the venue?</button>
+                <div class="answer">
+                    <p>You can fill in the enquiry form to tell us about your event.</p>
+                </div>
+
+                <button class="question">Can I visit the venue first?</button>
+                <div class="answer">
+                    <p>Please contact the company to arrange a venue visit.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <h2>Hanisah Event Space</h2>
+            <p>Kuala Terengganu, Terengganu</p>
+            <p>© 2026 Hanisah Event Space</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
